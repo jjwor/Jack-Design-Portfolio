@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jack Worobel — Mechanical Engineering & Computer Science portfolio. Projects spanning robotics, thermal simulation, product design, and software engineering." />
+  <title>Jack Worobel — Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Skip navigation link for keyboard/screen reader users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header role="banner">
+    <div class="header-inner">
+      <div class="name-block">
+        <p class="eyebrow" aria-label="Section label">Design Portfolio</p>
+        <h1>Jack Worobel</h1>
+        <p class="degree">B.S. Mechanical Engineering · Minor in Computer Science · UVM '26</p>
+        <address class="contact-line">
+          <a href="mailto:jjwor888@gmail.com" aria-label="Email Jack Worobel">jjwor888@gmail.com</a>
+          <span aria-hidden="true"> · </span>
+          <a href="tel:+16039189075" aria-label="Call Jack Worobel">(603) 918-9075</a>
+        </address>
+      </div>
+
+      <dl class="stats-grid" aria-label="Career highlights">
+        <div class="stat">
+          <dt class="stat-label">Projects</dt>
+          <dd class="stat-num">6</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-label">Internships</dt>
+          <dd class="stat-num">2</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-label">Languages</dt>
+          <dd class="stat-num">5+</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat-label">Nat'l Champions</dt>
+          <dd class="stat-num">1×</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="header-rule" role="separator" aria-hidden="true"></div>
+  </header>
+
+  <!-- ===================== NAV / FILTERS ===================== -->
+  <nav aria-label="Filter projects by category">
+    <div class="filter-bar" role="list">
+      <button
+        class="filter-btn active"
+        role="listitem"
+        aria-pressed="true"
+        data-filter="all"
+        aria-controls="project-grid"
+      >All</button>
+      <button class="filter-btn" role="listitem" aria-pressed="false" data-filter="Mechanical Engineering" aria-controls="project-grid">Mechanical Engineering</button>
+      <button class="filter-btn" role="listitem" aria-pressed="false" data-filter="Mechatronics" aria-controls="project-grid">Mechatronics</button>
+      <button class="filter-btn" role="listitem" aria-pressed="false" data-filter="Simulation" aria-controls="project-grid">Simulation</button>
+      <button class="filter-btn" role="listitem" aria-pressed="false" data-filter="Software" aria-controls="project-grid">Software</button>
+      <button class="filter-btn" role="listitem" aria-pressed="false" data-filter="Civil Engineering" aria-controls="project-grid">Civil Engineering</button>
+      <button class="filter-btn" role="listitem" aria-pressed="false" data-filter="Product Design" aria-controls="project-grid">Product Design</button>
+    </div>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- Live region so screen readers announce filter changes -->
+    <div aria-live="polite" aria-atomic="true" class="sr-only" id="filter-announce"></div>
+
+    <section
+      id="project-grid"
+      class="project-grid"
+      aria-label="Project portfolio"
+    >
+
+      <!-- ---- Card 1: Ice Chopper ---- -->
+      <article
+        class="card"
+        data-category="Mechanical Engineering"
+        aria-label="Powered Ice-Chopping Device project"
+        tabindex="0"
+      >
+        <div class="card-top">
+          <span class="tag" style="--accent:#4FC3F7">Capstone</span>
+          <time datetime="2025" class="card-year">2025</time>
+        </div>
+        <div class="card-icon" aria-hidden="true" style="--accent:#4FC3F7">❄️</div>
+        <p class="card-category">Mechanical Engineering</p>
+        <h2 class="card-title" style="--accent:#4FC3F7">Powered Ice-Chopping Device</h2>
+        <p class="card-subtitle">UVM Custodial Services — Client Project</p>
+        <p class="card-desc">Hired by UVM Custodial Services to engineer a solution for campus ice removal. Disassembled and modified a commercial snowblower, integrating custom-designed ice-breaking blades optimized using mechanical properties of ice to maximize tensile fracture. Managed timelines with formal project management techniques.</p>
+        <ul class="skills-row" aria-label="Skills used">
+          <li class="skill-chip" style="--accent:#4FC3F7">SolidWorks</li>
+          <li class="skill-chip" style="--accent:#4FC3F7">Mechanical Design</li>
+          <li class="skill-chip" style="--accent:#4FC3F7">Blade Geometry</li>
+          <li class="skill-chip" style="--accent:#4FC3F7">Project Management</li>
+        </ul>
+      </article>
+
+      <!-- ---- Card 2: Robot ---- -->
+      <article
+        class="card"
+        data-category="Mechatronics"
+        aria-label="Autonomous Robot project"
+        tabindex="0"
+        style="--card-bg:#0d1f14"
+      >
+        <div class="card-top">
+          <span class="tag" style="--accent:#A5D6A7">Robotics</span>
+          <time datetime="2025" class="card-year">2025</time>
+        </div>
+        <div class="card-icon" aria-hidden="true" style="--accent:#A5D6A7">🤖</div>
+        <p class="card-category">Mechatronics</p>
+        <h2 class="card-title" style="--accent:#A5D6A7">Autonomous Robot</h2>
+        <p class="card-subtitle">Mechatronics Final Project</p>
+        <p class="card-desc">Designed and built a fully functional robot integrating microcontrollers, actuators, and sensor arrays. Programmed autonomous motion using PID control alongside open- and closed-loop motor systems in an event-driven architecture.</p>
+        <ul class="skills-row" aria-label="Skills used">
+          <li class="skill-chip" style="--accent:#A5D6A7">PID Control</li>
+          <li class="skill-chip" style="--accent:#A5D6A7">Microcontrollers</li>
+          <li class="skill-chip" style="--accent:#A5D6A7">Sensor Integration</li>
+          <li class="skill-chip" style="--accent:#A5D6A7">C/C++</li>
+        </ul>
+      </article>
+
+      <!-- ---- Card 3: Snow Simulation ---- -->
+      <article
+        class="card"
+        data-category="Simulation"
+        aria-label="Snow Storage Thermal Simulation project"
+        tabindex="0"
+        style="--card-bg:#1e1200"
+      >
+        <div class="card-top">
+          <span class="tag" style="--accent:#FFB74D">Python</span>
+          <time datetime="2025" class="card-year">2025</time>
+        </div>
+        <div class="card-icon" aria-hidden="true" style="--accent:#FFB74D">🌡️</div>
+        <p class="card-category">Simulation &amp; Modeling</p>
+        <h2 class="card-title" style="--accent:#FFB74D">Snow Storage Thermal Simulation</h2>
+        <p class="card-subtitle">Heat Transfer Final Project</p>
+        <p class="card-desc">Built a Python simulation of summer snow storage in Vermont modeled as 3D transient heat transfer. Calculated optimal insulation R-values and geometries, producing actionable predictions of snow loss per insulation configuration.</p>
+        <ul class="skills-row" aria-label="Skills used">
+          <li class="skill-chip" style="--accent:#FFB74D">Python</li>
+          <li class="skill-chip" style="--accent:#FFB74D">Heat Transfer</li>
+          <li class="skill-chip" style="--accent:#FFB74D">3D Simulation</li>
+          <li class="skill-chip" style="--accent:#FFB74D">NumPy</li>
+        </ul>
+      </article>
+
+      <!-- ---- Card 4: Yahtzee ---- -->
+      <article
+        class="card"
+        data-category="Software"
+        aria-label="Yahtzee Game Engine project"
+        tabindex="0"
+        style="--card-bg:#130d1e"
+      >
+        <div class="card-top">
+          <span class="tag" style="--accent:#CE93D8">OOP</span>
+          <time datetime="2023" class="card-year">2023</time>
+        </div>
+        <div class="card-icon" aria-hidden="true" style="--accent:#CE93D8">🎲</div>
+        <p class="card-category">Software Engineering</p>
+        <h2 class="card-title" style="--accent:#CE93D8">Yahtzee Game Engine</h2>
+        <p class="card-subtitle">Intermediate Programming Final</p>
+        <p class="card-desc">Designed a fully playable terminal-based Yahtzee game using object-oriented programming. Built custom classes to model dice, scoring categories, and full game state — demonstrating clean architecture and game logic design.</p>
+        <ul class="skills-row" aria-label="Skills used">
+          <li class="skill-chip" style="--accent:#CE93D8">Python</li>
+          <li class="skill-chip" style="--accent:#CE93D8">OOP</li>
+          <li class="skill-chip" style="--accent:#CE93D8">Game Logic</li>
+          <li class="skill-chip" style="--accent:#CE93D8">Data Structures</li>
+        </ul>
+      </article>
+
+      <!-- ---- Card 5: Civil ---- -->
+      <article
+        class="card"
+        data-category="Civil Engineering"
+        aria-label="Subdivision Layout and Base Plans project"
+        tabindex="0"
+        style="--card-bg:#061414"
+      >
+        <div class="card-top">
+          <span class="tag" style="--accent:#80CBC4">Internship</span>
+          <time datetime="2025" class="card-year">2025</time>
+        </div>
+        <div class="card-icon" aria-hidden="true" style="--accent:#80CBC4">🗺️</div>
+        <p class="card-category">Civil Engineering</p>
+        <h2 class="card-title" style="--accent:#80CBC4">Subdivision Layout &amp; Base Plans</h2>
+        <p class="card-subtitle">O'Leary Burke Civil Associates</p>
+        <p class="card-desc">Created base plans and subdivision layouts following municipal zoning regulations using AutoCAD. Developed field skills in land surveying including property mapping and legal boundary interpretation.</p>
+        <ul class="skills-row" aria-label="Skills used">
+          <li class="skill-chip" style="--accent:#80CBC4">AutoCAD</li>
+          <li class="skill-chip" style="--accent:#80CBC4">Land Surveying</li>
+          <li class="skill-chip" style="--accent:#80CBC4">Zoning Regulations</li>
+          <li class="skill-chip" style="--accent:#80CBC4">Site Planning</li>
+        </ul>
+      </article>
+
+      <!-- ---- Card 6: Ear Seal ---- -->
+      <article
+        class="card"
+        data-category="Product Design"
+        aria-label="Silicone Ear Seal Design project"
+        tabindex="0"
+        style="--card-bg:#1e0a0a"
+      >
+        <div class="card-top">
+          <span class="tag" style="--accent:#EF9A9A">Internship</span>
+          <time datetime="2024" class="card-year">2024</time>
+        </div>
+        <div class="card-icon" aria-hidden="true" style="--accent:#EF9A9A">🎧</div>
+        <p class="card-category">Product Design</p>
+        <h2 class="card-title" style="--accent:#EF9A9A">Silicone Ear Seal Design</h2>
+        <p class="card-subtitle">Gentex Corporation</p>
+        <p class="card-desc">Designed silicone ear seals for sound attenuation and waterproofing at Gentex Corporation. Prototyped components in SolidWorks for 3D printing, analyzed materials via SDS sheets, and completed Engineering Change Orders within a professional product lifecycle workflow.</p>
+        <ul class="skills-row" aria-label="Skills used">
+          <li class="skill-chip" style="--accent:#EF9A9A">SolidWorks</li>
+          <li class="skill-chip" style="--accent:#EF9A9A">3D Printing</li>
+          <li class="skill-chip" style="--accent:#EF9A9A">Materials Analysis</li>
+          <li class="skill-chip" style="--accent:#EF9A9A">ECOs</li>
+        </ul>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer role="contentinfo">
+    <p class="footer-text">
+      <a href="mailto:jjwor888@gmail.com">jjwor888@gmail.com</a>
+      <span aria-hidden="true"> · </span>
+      <a href="tel:+16039189075">(603) 918-9075</a>
+      <span aria-hidden="true"> · </span>
+      <span>National Collegiate Rugby All-American</span>
+    </p>
+    <p class="footer-copy">© 2026 Jack Worobel</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
